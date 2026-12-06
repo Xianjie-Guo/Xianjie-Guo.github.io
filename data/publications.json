@@ -1,5 +1,20 @@
 [
     {
+        "title": "Stabilizing Continual Test-Time Adaptation via Low-Attention Patch Shuffling",
+        "authors": ["Shuai Yang", "Ran Ye", "Jie Pan", "Xianjie Guo", "Qianlong Dang", "LiChuan Gu"],
+        "venue": "Proceedings of the 41th AAAI Conference on Artificial Intelligence (AAAI), 2027",
+        "year": "2027",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/XXXXXXX",
+        "badges": [
+            { "icon": "award", "text": "CCF-A Conference" },
+            { "icon": "percentage", "text": "Acceptance Rate 13.2%" }
+        ],
+        "links": [
+            { "icon": "file-pdf", "text": "PDF", "url": "pdf/LAPS(2027).pdf" },
+            { "icon": "file-alt", "text": "Appendix", "url": "pdf/LAPS-app.pdf" }
+        ]
+    },
+    {
         "title": "Screening and Refinement for Causal Feature Selection under Sample Selection Bias",
         "authors": ["Jie Pan", "Shuai Yang", "Xinyu Miao", "Xianjie Guo", "Lichuan Gu"],
         "venue": "Knowledge-based Systems (KBS), 2027",
